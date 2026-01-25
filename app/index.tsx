@@ -156,9 +156,9 @@ export default function Index() {
         
         {[
           { base: 10, name: "Decimal", value: results.decimal, prefix: "" },
-          { base: 2, name: "Binary", value: results.binary, prefix: "0b" },
-          { base: 8, name: "Octal", value: results.octal, prefix: "0o" },
-          { base: 16, name: "Hexadecimal", value: results.hexadecimal, prefix: "0x" }
+          { base: 2, name: "Binary", value: results.binary, prefix: "" },
+          { base: 8, name: "Octal", value: results.octal, prefix: "" },
+          { base: 16, name: "Hexadecimal", value: results.hexadecimal, prefix: "" }
         ].map(({ base, name, value, prefix }) => (
           <View key={base} style={styles.resultRow}>
             <View style={styles.resultLabel}>
